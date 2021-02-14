@@ -1,3 +1,3 @@
-angular code split
-lazy loading
-typescript module
+* angular code split
+* lazy loading
+* typescript module
