@@ -11,3 +11,9 @@
 ## Further Reading
 * https://docs.cypress.io/api/utilities/_.html#each
 * https://github.com/cypress-io/cypress-example-recipes/blob/master/examples/testing-dom__csv-table/cypress/integration/spec.js
+
+## Topics
+* retry
+* screenshot
+* videos
+* skip/only - it block, describe
