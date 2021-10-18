@@ -4,3 +4,7 @@ https://app.diagrams.net/
 #### Free API
 * https://datausa.io/about/api/
 * https://restcountries.eu/
+
+#### Selenium Framework
+* https://github.com/CognizantOpenSource/Cognizant-Reusable-Automation-Framework-for-Testing
+* https://github.com/healenium/healenium-web
