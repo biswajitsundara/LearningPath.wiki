@@ -8,3 +8,6 @@ https://app.diagrams.net/
 #### Selenium Framework
 * https://github.com/CognizantOpenSource/Cognizant-Reusable-Automation-Framework-for-Testing
 * https://github.com/healenium/healenium-web
+
+#### Design Patterns
+* https://refactoring.guru/design-patterns
