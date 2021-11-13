@@ -14,3 +14,9 @@ https://www.youtube.com/watch?v=2wSgZ6hDGec
 * https://www.youtube.com/c/Academind
 * https://www.youtube.com/c/NishaSingla
 * https://www.youtube.com/c/Codevolution
+
+### Angular Reusable Layout
+https://www.youtube.com/watch?v=U4ftsqSt81w
+
+### Angular Bridge Pattern
+https://www.youtube.com/watch?v=2rQOu9TmuxE
