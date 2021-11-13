@@ -20,3 +20,9 @@ https://www.youtube.com/watch?v=U4ftsqSt81w
 
 ### Angular Bridge Pattern
 https://www.youtube.com/watch?v=2rQOu9TmuxE
+
+### Auto Refresh using RxJs
+https://www.youtube.com/watch?v=DvnzeCfYg0s
+
+### Login/Registration Example
+https://jasonwatmore.com/post/2020/04/28/angular-9-user-registration-and-login-example-tutorial
