@@ -15,6 +15,9 @@ https://www.youtube.com/watch?v=2wSgZ6hDGec
 * https://www.youtube.com/c/NishaSingla
 * https://www.youtube.com/c/Codevolution
 
+### Java Techie
+https://www.youtube.com/watch?v=Tf_VWOSKOQ4&list=PLVz2XdJiJQxwAhzEZSpDqXlfT7XvNPDIE
+
 ### Angular Reusable Layout
 https://www.youtube.com/watch?v=U4ftsqSt81w
 
