@@ -17,5 +17,13 @@
 * https://github.com/amiya-pattnaik/selenium-cucumber-java
 * https://medium.com/@priyank.it/cucumber-scenario-interface-usage-148b465dd51
 
-### Maven Cucumber HTML Report
+## Maven Cucumber HTML Report
 https://www.youtube.com/watch?v=klzR-EIVq50
+
+## Notes
+* Step definition class variables will be null before every scenario
+* In the same scenario the value will be there
+* If you want to share something use the static 
+* In a step definition file, we can call the method
+* In hooks also we can create object of the step definition class
+call methods
