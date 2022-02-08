@@ -29,3 +29,6 @@ https://www.youtube.com/watch?v=DvnzeCfYg0s
 
 ### Login/Registration Example
 https://jasonwatmore.com/post/2020/04/28/angular-9-user-registration-and-login-example-tutorial
+
+### Node JS
+https://www.youtube.com/watch?v=Oe421EPjeBE
