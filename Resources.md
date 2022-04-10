@@ -11,3 +11,7 @@ https://app.diagrams.net/
 
 #### Design Patterns
 * https://refactoring.guru/design-patterns
+
+#### Demo Apps
+* https://webix.com/demos/
+* bank app - https://webix.com/demos/bank-app/#!/top/customers?user=1/information
