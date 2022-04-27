@@ -2,6 +2,7 @@
 * https://docs.cypress.io/guides/core-concepts/introduction-to-cypress.html#Cypress-Can-Be-Simple-Sometimes
 * https://www.toolsqa.com/cypress/cypress-asynchronous-nature/
 * https://www.toolsqa.com/cypress/cypress-get-command/
+* https://docs.cypress.io/api/utilities/promise#Basic-Promise
 
 ## Channels
 * https://www.youtube.com/watch?v=idvtvsP1Ofs
@@ -33,3 +34,7 @@
 12. Plugins in cypress
 13. cy.intercept (cy.server, cy.route etc are outdated)
 14. what are the exceptions in cypress (not able to click, not able to locate etc)
+
+
+## Protractor
+https://github.com/igniteram/protractor-cucumber-typescript
