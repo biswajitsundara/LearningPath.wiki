@@ -15,6 +15,11 @@
 * [React all hooks - Pedro Tech](https://www.youtube.com/watch?v=LlvBzyy-558)
 * [React context API DevEd](https://www.youtube.com/watch?v=3yrMcx02jXs)
 
+## Advanced
+* [Write better code in React - WebDevSimplified] (https://www.youtube.com/watch?v=0yzoAbrjV6k)
+* [React Anti Patterns - Fireship io](https://www.youtube.com/watch?v=b0IZo2Aho9Y)
+* [React Design Patterns - Coding with Mr. M] (https://www.youtube.com/watch?v=Luw90ESdSwI&list=PLgeETUaEEds5HE2uGWezJxYeZwpBonHr-)
+
 ## Projects
 * [Todo app- DevEd](https://www.youtube.com/watch?v=pCA4qpQDZD8)
 * [Pokemon App](https://www.youtube.com/watch?v=Iz5iNOMCIjY)
