@@ -4,6 +4,7 @@
 * [React 18 - Codevolution](https://www.youtube.com/watch?v=jLS0TkAHvRg)
 * [React Forms - Lama Dev](https://www.youtube.com/watch?v=tIdNeoHniEY)
 * [React cards](https://www.youtube.com/watch?v=4KxHcbQ8GYQ)
+* [React Channel - Procademy](https://www.youtube.com/c/procademyn/videos)
 
 ## React Testing
 * [React Testing Tutorial - codevolution](https://www.youtube.com/watch?v=T2sv8jXoP4s&list=PLC3y8-rFHvwirqe1KHFCHJ0RqNuN61SJd)
