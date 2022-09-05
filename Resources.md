@@ -15,3 +15,10 @@ https://app.diagrams.net/
 #### Demo Apps
 * https://webix.com/demos/
 * bank app - https://webix.com/demos/bank-app/#!/top/customers?user=1/information
+
+### Testleaf playground
+* https://platform.testleaf.com/#/
+
+### Practice
+* https://www.hackerrank.com/
+* https://leetcode.com/
