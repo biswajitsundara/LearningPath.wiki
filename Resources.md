@@ -22,3 +22,7 @@ https://app.diagrams.net/
 ### Practice
 * https://www.hackerrank.com/
 * https://leetcode.com/
+
+### Akhil Sharma
+* https://github.com/DominateAi/Dominate-OpenSource-version
+* https://whimsical.com/system-design-stock-trading-platforms-scaler-J4jsLowyxtaQnZYqxkrLWN
