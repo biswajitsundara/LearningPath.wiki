@@ -10,8 +10,7 @@ https://app.diagrams.net/
 * https://github.com/healenium/healenium-web
 
 #### Design Patterns
-* https://refactoring.guru/design-patterns
-
+* https://refactoring.guru/design-pattern
 #### Demo Apps
 * https://webix.com/demos/
 * bank app - https://webix.com/demos/bank-app/#!/top/customers?user=1/information
@@ -26,3 +25,10 @@ https://app.diagrams.net/
 ### Akhil Sharma
 * https://github.com/DominateAi/Dominate-OpenSource-version
 * https://whimsical.com/system-design-stock-trading-platforms-scaler-J4jsLowyxtaQnZYqxkrLWN
+
+### Daily Coding Problems
+* https://github.com/dailyquestions/daily-coding-problems
+
+### Resume
+* careercup.com/resume
+
