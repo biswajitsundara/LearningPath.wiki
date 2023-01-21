@@ -35,3 +35,6 @@ https://app.diagrams.net/
 ### Free Website Samples
 * https://html5up.net/
 
+## How to publish react native app to playstore
+https://www.youtube.com/watch?v=oBWBDaqNuws
+
