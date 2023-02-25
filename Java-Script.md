@@ -10,3 +10,6 @@
 
 ## Interview Questions
 https://github.com/sudheerj/javascript-interview-questions
+
+## This keyword
+https://www.youtube.com/watch?v=zE9iro4r918
