@@ -46,6 +46,7 @@
 * [Write better code in React - WebDevSimplified](https://www.youtube.com/watch?v=0yzoAbrjV6k)
 * [React Anti Patterns - Fireship io](https://www.youtube.com/watch?v=b0IZo2Aho9Y)
 * [React Design Patterns - Coding with Mr. M](https://www.youtube.com/watch?v=Luw90ESdSwI&list=PLgeETUaEEds5HE2uGWezJxYeZwpBonHr-)
+* [Pagination](https://www.youtube.com/watch?v=wAGIOCqS8tk)
 
 ## Projects
 * [Todo app- DevEd](https://www.youtube.com/watch?v=pCA4qpQDZD8)
@@ -54,3 +55,21 @@
 
 ## Reference
 * [Amazon Clone Github](https://github.com/ib-sundeep/amazon-clone/tree/master-class)
+
+## Learning Path
+<b>Preface</b>
+* Single Page Applications
+* Component Based Architecture
+* Imperative & Declarative approach
+* VDOM
+
+<b>Helper Tools</b>
+* Visual Builder extensions
+* Macros
+
+<b>React Basics</b>
+* What is it?
+* First App
+* Folder Structure
+* Without JSX
+* JSX Expressions
