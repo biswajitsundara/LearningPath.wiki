@@ -1,9 +1,12 @@
 ## Pre Requisites
 * HTML
-* CSS
-* Java Script
 * Node JS 
 * VS Code
+
+## CSS
+* CSS Basics
+* Flexbox
+* Grid
 
 ## Java Script
 * Basic Syntax
@@ -36,6 +39,7 @@
 * useReducer
 * useMemo
 * useCallback
+* Custom Hooks
 
 ## React UI Framework
 * **Material UI**
