@@ -6,7 +6,7 @@
 * Your First Vite React App
 * Vite ESlint
 
-Basic Components
+## Basic Components
 Thinking In Components
 JSX Basics
 Creating Components
@@ -16,7 +16,7 @@ Importing Non-JS Files
 User Card Introduction
 User Card Walkthrough
 
-Basic Stateful Components
+## Basic Stateful Components
 useState Hook
 State In Class Components
 Input Event Listeners
@@ -26,7 +26,7 @@ Counter With Name Project Walkthrough
 
 
 
-Component Lifecycle
+## Component Lifecycle
 Virtual DOM
 Component Lifecycle
 useEffect Hook
@@ -39,7 +39,7 @@ StrictMode
 Fetching Data From An API
 
 
-Advanced Components
+## Advanced Components
 React Dev Tools
 Conditional Rendering
 Rendering Lists
@@ -52,7 +52,7 @@ Simple Todo List Project Introduction
 Simple Todo List Project Walkthrough
 
 
-Basic Hooks
+## Basic Hooks
 Hook Rules
 useRef Hook
 Refs In Class Components
@@ -67,7 +67,7 @@ useLocalStorage Custom Hook Project Introduction
 useLocalStorage Custom Hook Project Walkthrough
 
 
-Forms
+## Forms
 Form Basics
 One Way Data Flow
 useState vs useRef
@@ -77,7 +77,7 @@ Form Libraries
 React Hook Form Implementation
 
 
-Advanced Stateful Components
+## Advanced Stateful Components
 useReducer Hook
 useContext Hook
 Context In Class Components
@@ -88,7 +88,7 @@ Advanced Todo List Introduction
 Advanced Todo List Walkthrough
 
 
-Routing
+## Routing
 Routing Without A Library
 React Router Basics
 Nested Routes
